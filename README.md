@@ -1,5 +1,4 @@
-# First-ML-classifier
-My first ML model using Scikit-Learn. Predicted house prices using Linear Regression and Decision Tree. Got 100% Accuracy in Iris Classification. Used Train/Test Split, Metrics and Graphs.
+
 # First ML Classifier 🤖
 
 My first Machine Learning project!
