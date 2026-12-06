@@ -1,13 +1,29 @@
-
 # First ML Classifier 🤖
 
-My first Machine Learning project!
+My first Machine Learning project built in Google Colab!
 
-## What does it do?
-This project classifies data using Machine Learning.
-It takes input data and predicts which category it belongs to.
+## What I Did
 
-## How to run?
-1. Install packages:
-```bash
-pip install -r requirements.txt
+### 1. California Housing Price Prediction
+Predict house prices using:
+- Linear Regression
+- Decision Tree Regressor
+
+**Results:**
+- Linear Regression R2 Score: 0.5758
+- Decision Tree R2 Score: 0.6221
+
+### 2. Iris Flower Classification
+Classify Iris flowers using Decision Tree Classifier.
+
+**Result:**
+- Accuracy: 100.00%
+
+## Tools Used
+- Python, Pandas, NumPy
+- Scikit-learn, Matplotlib, Seaborn
+- Google Colab
+
+## How to Run
+Click "Open in Colab" on the notebook file and Run All!
+
